@@ -241,7 +241,7 @@ const (
 	JobCanceled   = "canceled"
 )
 
-// Job is an async task (sign_video, captions, sign_morph).
+// Job is an async task (sign_video, captions, morph).
 type Job struct {
 	ID         string          `json:"id"`
 	Object     string          `json:"object"`
