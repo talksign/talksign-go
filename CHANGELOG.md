@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 (unreleased)
+
+- Speech to speech is removed: the API no longer offers it.
+
 ## 0.1.0 (2026-11-29)
 
 - First release.

@@ -39,7 +39,6 @@ type Client struct {
 	SpeechToSign   *SpeechToSignService
 	Avatars        *AvatarsService
 	SignToSpeech   *SignToSpeechService
-	SpeechToSpeech *SpeechToSpeechService
 	Voice          *VoiceService
 	Jobs           *JobsService
 	Uploads        *UploadsService
@@ -104,7 +103,6 @@ func NewClient(opts ...Option) (*Client, error) {
 	c.SpeechToSign = &SpeechToSignService{c}
 	c.Avatars = &AvatarsService{c}
 	c.SignToSpeech = &SignToSpeechService{c}
-	c.SpeechToSpeech = &SpeechToSpeechService{c}
 	c.Voice = &VoiceService{c}
 	c.Jobs = &JobsService{c}
 	c.Uploads = &UploadsService{c}

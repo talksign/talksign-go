@@ -216,16 +216,6 @@ func (s *SignToSpeechService) Create(ctx context.Context, body map[string]any, o
 	return out, err
 }
 
-// SpeechToSpeechService translates between spoken languages.
-type SpeechToSpeechService struct{ c *Client }
-
-// Create translates the text.
-func (s *SpeechToSpeechService) Create(ctx context.Context, p SpeechToSpeechRequest, opts ...RequestOption) (*SpeechToSpeechResponse, error) {
-	out := new(SpeechToSpeechResponse)
-	_, err := s.c.do(ctx, request{method: http.MethodPost, path: "/speech-to-speech", body: p}, out, opts)
-	return out, err
-}
-
 // VoiceService: text to speech.
 type VoiceService struct{ c *Client }
 

@@ -190,26 +190,6 @@ type AvatarQualityResult struct {
 	Warnings []Message `json:"warnings"`
 }
 
-// SpeechToSpeechRequest translates text between spoken languages.
-type SpeechToSpeechRequest struct {
-	Text            string  `json:"text"`
-	ToLang          string  `json:"toLang"`
-	FromLang        string  `json:"fromLang,omitempty"`
-	Model           string  `json:"model,omitempty"`
-	DurationSeconds float64 `json:"durationSeconds,omitempty"`
-}
-
-// SpeechToSpeechResponse is the translation.
-type SpeechToSpeechResponse struct {
-	Success bool `json:"success"`
-	Data    struct {
-		TranslatedText string  `json:"translatedText"`
-		FromLang       *string `json:"fromLang"`
-		ToLang         string  `json:"toLang"`
-	} `json:"data"`
-	Usage *Usage `json:"usage,omitempty"`
-}
-
 // ModelOption is one selectable model.
 type ModelOption struct {
 	ID          string `json:"id"`

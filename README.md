@@ -98,7 +98,6 @@ The app then uses the token with the [JavaScript SDK](https://github.com/talksig
 | `Uploads` | `Create` |
 | `Meetings` | `Create`, `Get`, `Stop` |
 | `Voice` | `Create` (MP3 bytes), `CreateJSON`, `Voices` |
-| `SpeechToSpeech` | `Create` |
 | `SignToSpeech` | `Create` (not available yet: answers 501) |
 | `Models` | `List`, `Warmup` |
 | `Balance` | `Get` |
