@@ -20,8 +20,11 @@ type SignRequest struct {
 	// Language: "asl" (default) or "bsl".
 	Language string `json:"language,omitempty"`
 	// Avatar: preset id ("arthur", "amara") or one of your custom avatar ids.
-	Avatar          string         `json:"avatar,omitempty"`
-	Model           string         `json:"model,omitempty"`
+	Avatar string `json:"avatar,omitempty"`
+	// Model: "echo-2.0" (default) or "echo-2.0-lite" (sign videos: the real-time model, 720p only).
+	Model string `json:"model,omitempty"`
+	// Resolution of sign videos (Studio): "720p" (default) or "1080p" (Echo 2.0 only).
+	Resolution      string         `json:"resolution,omitempty"`
 	DurationSeconds float64        `json:"durationSeconds,omitempty"`
 	Config          map[string]any `json:"config,omitempty"`
 }
