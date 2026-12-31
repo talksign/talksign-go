@@ -2,7 +2,7 @@
 
 ## 0.2.0 (unreleased)
 
-- `SignRequest.Resolution`: sign videos in `720p` (default) or `1080p`; `Model` can be `echo-2.0-lite` (720p only). API prices are now per second.
+- `SignRequest.Resolution`: sign videos in `720p` (default) or `1080p`. API prices are now per second.
 - Speech to speech is removed: the API no longer offers it.
 
 ## 0.1.0 (2026-11-29)
